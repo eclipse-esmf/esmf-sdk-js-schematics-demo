@@ -1,8 +1,14 @@
 # SDK JS Schematics :: Demo APP ✨
 
-Experience the JS Schematics by trying its [JS Schematics Demo](https://eclipse-esmf.github.io/esmf-sdk-js-schematics-demo/)
+## Project Status: Archived
 
-Feel free to provide feedback or report any issues you encounter.
+This project has been archived and is no longer actively maintained.
+
+The **ESMF JS SDK** is still available as a separate open-source project and can be found here:
+
+[https://github.com/eclipse-esmf/esmf-sdk-js-aspect-model-loader](https://github.com/eclipse-esmf/esmf-sdk-js-aspect-model-loader)
+
+Please refer to the Aspect Model Loader repository for further information and continued availability of the library.
 
 ## Table of Contents
 
